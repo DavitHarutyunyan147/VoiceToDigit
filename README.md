@@ -1,5 +1,10 @@
 # 🎧 Telegram Bot: Digit Audio to Text Prediction
 
+<p align="center">
+  <img src="assets/voice-to-digit.svg" alt="VoiceToDigit project overview" width="100%" />
+</p>
+
+
 This project implements a Telegram bot that recognizes spoken digits (0–9) from voice messages.  
 It uses a trained Neural Network (Keras Sequential model), Librosa for audio preprocessing (mel-spectrograms), and `pyTelegramBotAPI` for Telegram integration.
 
