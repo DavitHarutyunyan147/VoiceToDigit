@@ -35,8 +35,8 @@ It uses a trained Neural Network (Keras Sequential model), Librosa for audio pre
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/telegram-digit-bot.git
-   cd telegram-digit-bot
+   git clone https://github.com/DavitHarutyunyan147/VoiceToDigit.git
+   cd VoiceToDigit
 
 2. **Install dependencies**
 
@@ -153,7 +153,7 @@ print(prediction.argmax())  # => 0–9
 
 ## 📜 License
 
-MIT License © [Your Name](https://github.com/yourusername)
+MIT License © [Davit Harutyunyan](https://github.com/DavitHarutyunyan147)
 
 ---
 
